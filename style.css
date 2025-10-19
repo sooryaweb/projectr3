@@ -1,0 +1,35 @@
+.sec2{
+    background-image: url(pic1.avif);
+    background-size: cover;
+    height: 800px;
+    width: 1800px;
+}
+.sec2{
+    color: rgb(29, 107, 81);
+    text-align: center;
+}
+.sec3{
+    /* padding: 100px; */
+    text-align: center;
+}
+.sec4{
+    background-image: url();
+}
+.sec5{
+    background-color: rgb(127, 196, 196);
+    color: azure;
+    height: 400px;
+    text-align: center;
+}
+.sec6{
+    background-color: rgb(106, 226, 186);
+    color: azure;
+    height: 400px;
+    text-align: center;
+}
+.sec7{
+    background-color: rgb(42, 43, 42);
+    color: azure;
+    height: 400px;
+    text-align: center;
+}
